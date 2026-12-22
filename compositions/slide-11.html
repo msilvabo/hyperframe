@@ -1,0 +1,173 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(0, 163, 255, 0.22), transparent 55%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 80px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 16px;
+    }
+    .step {
+      background: rgba(12, 19, 36, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 24px;
+      padding: 38px 34px;
+      min-height: 490px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+    }
+    .time-badge {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #00a3ff;
+      color: #060a14;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 800;
+    }
+    .step h3 {
+      margin-top: 24px;
+      font-size: 36px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    .step ul {
+      margin-top: 22px;
+      padding-left: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 27px;
+      line-height: 1.38;
+      color: #cbd5e1;
+    }
+    .interaction-tag {
+      padding-top: 18px;
+      border-top: 1px solid rgba(56, 189, 248, 0.25);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #38bdf8;
+      font-weight: 700;
+    }
+    .banner {
+      padding: 22px 32px;
+      border-radius: 16px;
+      background: rgba(0, 163, 255, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      font-size: 28px;
+      color: #f8fafc;
+      text-align: center;
+      font-weight: 600;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-11" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">05 · DEMO EN VIVO INTERACTIVA (SIN SLIDES)</span>
+          <span class="slide-num">10 / 13</span>
+        </div>
+        <h2 class="title">VideoFactory en vivo</h2>
+      </div>
+
+      <div class="steps">
+        <div id="s11-1" class="step">
+          <div>
+            <span class="time-badge">MOMENTO 1</span>
+            <h3>Arranque + Interacción #1</h3>
+            <ul>
+              <li>Abrir workspace de <strong>VideoFactory</strong> y lanzar <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">orca-video-orchestrator</span>.</li>
+              <li>Preguntar al público el <strong>tono o gancho</strong> deseado antes de aprobar <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">plan.md</span>.</li>
+            </ul>
+          </div>
+          <div class="interaction-tag">Input del público</div>
+        </div>
+
+        <div id="s11-2" class="step">
+          <div>
+            <span class="time-badge">MOMENTO 2</span>
+            <h3>Procesamiento paralelo + #2</h3>
+            <ul>
+              <li>Mostrar barra lateral de estados mientras corren FFmpeg, silencios, Whisper y <span style="font-family: 'JetBrains Mono', monospace;">validar_timeline.py</span>.</li>
+              <li>Explicar <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">BotDirector</span>, <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">BotQA</span> y <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">BotProducer</span> (<span style="font-family: 'JetBrains Mono', monospace;">SOUL.md</span>).</li>
+            </ul>
+          </div>
+          <div class="interaction-tag">Micro-Q&amp;A en vivo</div>
+        </div>
+
+        <div id="s11-3" class="step">
+          <div>
+            <span class="time-badge">MOMENTO 3</span>
+            <h3>Preview + Interacción #3</h3>
+            <ul>
+              <li>Mostrar <span style="font-family: 'JetBrains Mono', monospace; color: #38bdf8;">preview_540p.mp4</span> / vista React + Remotion y validación técnica.</li>
+              <li>Pedir un ajuste concreto al público (ritmo, texto, subtítulo o zoom) y re-ejecutar solo la parte afectada.</li>
+            </ul>
+          </div>
+          <div class="interaction-tag">Ajuste en vivo</div>
+        </div>
+      </div>
+
+      <div class="banner">
+        A partir de aquí pasamos directo al entorno Orca — sin diapositivas durante la ejecución.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s11-1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s11-2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.fromTo("#s11-3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-11"] = tl;
+  </script>
+</template>

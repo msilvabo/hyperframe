@@ -1,0 +1,160 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(0, 163, 255, 0.14), transparent 50%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 80px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      margin-top: 24px;
+    }
+    .card {
+      background: rgba(12, 19, 36, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 24px;
+      padding: 44px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 580px;
+      opacity: 0;
+    }
+    .icon-box {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      background: rgba(0, 163, 255, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card h3 {
+      margin-top: 32px;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+    .card p {
+      margin-top: 22px;
+      font-size: 30px;
+      line-height: 1.42;
+      color: #cbd5e1;
+    }
+    .tag {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-04" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">02 · EL PROBLEMA (2/2)</span>
+          <span class="slide-num">03 / 13</span>
+        </div>
+        <h2 class="title">Escala, costos y memoria entre proyectos</h2>
+      </div>
+
+      <div class="cards">
+        <div id="s04-c1" class="card">
+          <div>
+            <div class="icon-box">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 8V40M10 18H38M10 18L6 30H14L10 18ZM38 18L34 30H42L38 18Z" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Un solo modelo no es óptimo</h3>
+            <p>Usar un modelo pesado para tareas mecánicas desperdicia cuota; usar uno ligero en decisiones complejas baja la calidad.</p>
+          </div>
+          <div class="tag">Costo vs. Calidad</div>
+        </div>
+
+        <div id="s04-c2" class="card">
+          <div>
+            <div class="icon-box">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="8" width="20" height="24" rx="4" stroke="#38BDF8" stroke-width="3" />
+                <rect x="20" y="16" width="20" height="24" rx="4" fill="#0C1324" stroke="#FB7185" stroke-width="3" />
+              </svg>
+            </div>
+            <h3>Riesgo de sobrescritura</h3>
+            <p>Sin fronteras claras ni aislamiento, un agente puede modificar o romper archivos de otra capa del proyecto.</p>
+          </div>
+          <div class="tag">Sin límites de capa</div>
+        </div>
+
+        <div id="s04-c3" class="card">
+          <div>
+            <div class="icon-box">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="16" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 4" />
+                <path d="M24 14V24L30 28" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Sin memoria transversal</h3>
+            <p>En cada proyecto nuevo hay que repetir reglas, estilo de edición y estándares de calidad desde cero.</p>
+          </div>
+          <div class="tag">Cero reutilización</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s04-c1", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s04-c2", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.fromTo("#s04-c3", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-04"] = tl;
+  </script>
+</template>

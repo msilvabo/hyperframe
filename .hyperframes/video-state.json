@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "historyId": "d281d853-53dc-41ab-a049-4663e64bda4c",
+  "currentRevision": "f28a7556-c415-452f-90ed-5eb66c3f6fad",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "compositions/slide-01.html": {
+      "hash": "99450477a1dc3513f23e66bc3fabaadaa2950cff8091a3dbeffc67275007e828",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\99\\99450477a1dc3513f23e66bc3fabaadaa2950cff8091a3dbeffc67275007e828"
+    },
+    "compositions/slide-03.html": {
+      "hash": "cfa297d023684d77a5956f6640ee3f2744839a4ce7c2df735780248f4f756355",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\cf\\cfa297d023684d77a5956f6640ee3f2744839a4ce7c2df735780248f4f756355"
+    },
+    "compositions/slide-04.html": {
+      "hash": "58286283d5f514982f90653e9d7e9fb8fe113786ea627d78f0cdc85a4275a6ee",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\58\\58286283d5f514982f90653e9d7e9fb8fe113786ea627d78f0cdc85a4275a6ee"
+    },
+    "compositions/slide-05.html": {
+      "hash": "42f3f2e6df28078767f7e5e990b72d12fedf45b4f64147c5d97ec9fc2b7d0f47",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\42\\42f3f2e6df28078767f7e5e990b72d12fedf45b4f64147c5d97ec9fc2b7d0f47"
+    },
+    "compositions/slide-06.html": {
+      "hash": "6a57fd8e3bbe0d98103914f06046c10e0c648963399c20ebeb3dcecf2299121e",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\6a\\6a57fd8e3bbe0d98103914f06046c10e0c648963399c20ebeb3dcecf2299121e"
+    },
+    "compositions/slide-07.html": {
+      "hash": "bcf1f06f48aaf52cbdd6a07a21d12e09edc989d324f7f95acc853a1080bbf34b",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\bc\\bcf1f06f48aaf52cbdd6a07a21d12e09edc989d324f7f95acc853a1080bbf34b"
+    },
+    "compositions/slide-08.html": {
+      "hash": "00fac0cf953a4fdd55587aad9bf483dbccd5977cc27327afd36afcb86ea72ce4",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\00\\00fac0cf953a4fdd55587aad9bf483dbccd5977cc27327afd36afcb86ea72ce4"
+    },
+    "compositions/slide-09.html": {
+      "hash": "9bd81569d0f6cd1855b506328658ffa00792fa9c39521c305e2efde6f64632aa",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\9b\\9bd81569d0f6cd1855b506328658ffa00792fa9c39521c305e2efde6f64632aa"
+    },
+    "compositions/slide-10.html": {
+      "hash": "67b7890e133b299c43f78f0ec19c25bdc453b424219a0f41a51340321b9309f9",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\67\\67b7890e133b299c43f78f0ec19c25bdc453b424219a0f41a51340321b9309f9"
+    },
+    "compositions/slide-11.html": {
+      "hash": "ba33dcbaaecfdeb9018e8252501c60e5037693f1a45ad45e06a8d8746356140f",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\ba\\ba33dcbaaecfdeb9018e8252501c60e5037693f1a45ad45e06a8d8746356140f"
+    },
+    "compositions/slide-12.html": {
+      "hash": "ced7565d82a10c053fa442366e4ea6d8ba81c7c93d1698129a361f8d8edcd6f0",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\ce\\ced7565d82a10c053fa442366e4ea6d8ba81c7c93d1698129a361f8d8edcd6f0"
+    },
+    "compositions/slide-13.html": {
+      "hash": "583fdd8a15057a311a497805dd0b53f07c8a12f5660f2c029b104b001c4c5b1c",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\58\\583fdd8a15057a311a497805dd0b53f07c8a12f5660f2c029b104b001c4c5b1c"
+    },
+    "compositions/slide-14.html": {
+      "hash": "90fd1b08c8c736c7f05db78647acf970ecaf51e5be208298db1650d6040116ee",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\90\\90fd1b08c8c736c7f05db78647acf970ecaf51e5be208298db1650d6040116ee"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "c26d06fade9cc16e9b13e5e090c477d1c4d7bae304a13829455b5d255ac20f37",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\c2\\c26d06fade9cc16e9b13e5e090c477d1c4d7bae304a13829455b5d255ac20f37"
+    },
+    "meta.json": {
+      "hash": "b08fbbde8cb79e36fd896ff5d52dff3db7719caebd57939d3f1d8e646d300ecf",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\b0\\b08fbbde8cb79e36fd896ff5d52dff3db7719caebd57939d3f1d8e646d300ecf"
+    },
+    "orca-presentation.md": {
+      "hash": "25d03b1e67fb65853c447347c8869256296dea72b74d2319e1a2126eb753c77d",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\25\\25d03b1e67fb65853c447347c8869256296dea72b74d2319e1a2126eb753c77d"
+    },
+    "package.json": {
+      "hash": "cda4a08f0430edeb05a2c7aeb61e1e4170ed2361aaa15167a3a2794e30886cb2",
+      "content": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\cd\\cda4a08f0430edeb05a2c7aeb61e1e4170ed2361aaa15167a3a2794e30886cb2"
+    }
+  },
+  "revisions": {
+    "ee661bf2-a4ef-4567-8351-df65d14c7fad": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797951550480,
+      "endedAt": 1797951550484,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\91\\911eb6586231fe23c08d2ce242df1d3d87bd3107e2c527a4a92f6a2fde2d88f5",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\bc\\bc7c86bc8ce4c66b11b1676bf290b0ca433ba7ec4b7cf76c1246a735f15a8d9b"
+        }
+      }
+    },
+    "f28a7556-c415-452f-90ed-5eb66c3f6fad": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797952008451,
+      "endedAt": 1797952008481,
+      "files": {
+        "compositions/slide-01.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\9d\\9d8761c35dbe85b52713a86f8e0a53ec2719d4101f92d3519568f07c09758a90",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\99\\99450477a1dc3513f23e66bc3fabaadaa2950cff8091a3dbeffc67275007e828"
+        },
+        "compositions/slide-02.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\8f\\8fd10a10a2564b8dcb5db90dc1593778f8f5560ebeadec18d1b244b90dde5326",
+          "after": null
+        },
+        "compositions/slide-03.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\61\\61bc1766fc8f32fbf55bb4eb53bb523e276e2f2f6e19238e0aa760e0c91a8318",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\cf\\cfa297d023684d77a5956f6640ee3f2744839a4ce7c2df735780248f4f756355"
+        },
+        "compositions/slide-04.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\e5\\e5d6452930f10ccfec7b156579213929b9d411e4f7bcfac044da06361f8e0fd8",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\58\\58286283d5f514982f90653e9d7e9fb8fe113786ea627d78f0cdc85a4275a6ee"
+        },
+        "compositions/slide-05.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\ba\\ba1d7234bdaeed981b643075034e8f249bf9430005c8643112a8137074d93153",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\42\\42f3f2e6df28078767f7e5e990b72d12fedf45b4f64147c5d97ec9fc2b7d0f47"
+        },
+        "compositions/slide-06.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\58\\58cb76933395ed8599158eb248ddea9228b9dad2457cc74e3e0434d016d64df8",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\6a\\6a57fd8e3bbe0d98103914f06046c10e0c648963399c20ebeb3dcecf2299121e"
+        },
+        "compositions/slide-07.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\b6\\b6fcb9b54f455d43c66c664f7a851b49c8cc3c068eda951bcc358a9f2c3c5e38",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\bc\\bcf1f06f48aaf52cbdd6a07a21d12e09edc989d324f7f95acc853a1080bbf34b"
+        },
+        "compositions/slide-08.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\19\\19f81115c66a49ea9383a8948b6760cf919b47b5241c7308674d68413f5a71f6",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\00\\00fac0cf953a4fdd55587aad9bf483dbccd5977cc27327afd36afcb86ea72ce4"
+        },
+        "compositions/slide-09.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\60\\609bf0e2110473fe0028fd841f29a05d6949216548ba5409c8cd27b2f3f62c4c",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\9b\\9bd81569d0f6cd1855b506328658ffa00792fa9c39521c305e2efde6f64632aa"
+        },
+        "compositions/slide-10.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\88\\88ff3d886992964f3499816d624091ff32d4d50d79583ba945a7e8f363010678",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\67\\67b7890e133b299c43f78f0ec19c25bdc453b424219a0f41a51340321b9309f9"
+        },
+        "compositions/slide-11.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\28\\28fea46d27b18535fa993b59c748ba72e6f4c858028a46cd93efac5051a44429",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\ba\\ba33dcbaaecfdeb9018e8252501c60e5037693f1a45ad45e06a8d8746356140f"
+        },
+        "compositions/slide-12.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\4d\\4dc57e4fe36eeaa3afeb9b37cc73993bc384736a7803045ab540877522723930",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\ce\\ced7565d82a10c053fa442366e4ea6d8ba81c7c93d1698129a361f8d8edcd6f0"
+        },
+        "compositions/slide-13.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\3b\\3b5d4b64cc5c4b0fa164db858f9073e60eab2550584ec80e89acc220187f6a1b",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\58\\583fdd8a15057a311a497805dd0b53f07c8a12f5660f2c029b104b001c4c5b1c"
+        },
+        "compositions/slide-14.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\3c\\3cf2bf58b1109b87cbf5f1fb2ed5c59d120f2578ceb6ea786d5b0fb2f8b08878",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\90\\90fd1b08c8c736c7f05db78647acf970ecaf51e5be208298db1650d6040116ee"
+        },
+        "index.html": {
+          "before": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\bc\\bc7c86bc8ce4c66b11b1676bf290b0ca433ba7ec4b7cf76c1246a735f15a8d9b",
+          "after": "C:\\Users\\moises.silva\\.cache\\hyperframes\\history\\d281d853-53dc-41ab-a049-4663e64bda4c\\blobs\\c2\\c26d06fade9cc16e9b13e5e090c477d1c4d7bae304a13829455b5d255ac20f37"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "f28a7556-c415-452f-90ed-5eb66c3f6fad",
+      "id": "ea23cad7-77d5-4a7e-b7b2-9c17d38910bb"
+    },
+    "revisions": {
+      "ee661bf2-a4ef-4567-8351-df65d14c7fad": [
+        {
+          "id": "6eeb115e-05dc-4b02-9172-2b3f7905bcdd",
+          "scope": "project",
+          "report": "C:\\learning\\Hyperframe\\orca\\.hyperframes\\artifacts\\checks\\6eeb115e-05dc-4b02-9172-2b3f7905bcdd.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797951606037,
+          "contentHash": "13260716d17dec1fb6f78d143f473d1790843cf843fd066dbf1c56e448f16526",
+          "revision": "ee661bf2-a4ef-4567-8351-df65d14c7fad",
+          "inputFingerprint": "11e9dec7217a9aecf4d16c184c282157ec06bb4219849edd09a67a1c986dd085",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "f28a7556-c415-452f-90ed-5eb66c3f6fad": [
+        {
+          "id": "ea23cad7-77d5-4a7e-b7b2-9c17d38910bb",
+          "scope": "project",
+          "report": "C:\\learning\\Hyperframe\\orca\\.hyperframes\\artifacts\\checks\\ea23cad7-77d5-4a7e-b7b2-9c17d38910bb.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797952063782,
+          "contentHash": "0d848f776633be3a80f1969f7c0be9f208b30c383119a3f8300cac4cd941ff8f",
+          "revision": "f28a7556-c415-452f-90ed-5eb66c3f6fad",
+          "inputFingerprint": "fe6c7abaaa2bd6d9b1f3b81c63ae88560d6cd4b4c070b403c203abfd4a369643",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "77a12812-1800-4146-801c-7b0705733f90",
+        "scope": "project",
+        "report": "C:\\learning\\Hyperframe\\orca\\.hyperframes\\artifacts\\checks\\77a12812-1800-4146-801c-7b0705733f90.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797951469100,
+        "contentHash": "466ed69f97bf1af0c6a79a047417eae7d5b1d01cf9f6770623461aae1087a626",
+        "revision": null,
+        "inputFingerprint": "253c9ff31f908753ce42c1ef20bbf96d9683ae5eb0d858bad41baa2a62250200",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

@@ -1,0 +1,170 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 75% 40%, rgba(0, 163, 255, 0.16), transparent 52%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 80px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+    .flow-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 20px;
+    }
+    .contract-card {
+      background: rgba(12, 19, 36, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 24px;
+      padding: 40px 34px;
+      min-height: 410px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+    }
+    .contract-card.featured {
+      border: 2px solid #00a3ff;
+      background: linear-gradient(180deg, rgba(0, 163, 255, 0.16), rgba(12, 19, 36, 0.94));
+    }
+    .file-name {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 32px;
+      font-weight: 800;
+      color: #38bdf8;
+    }
+    .contract-card h3 {
+      margin-top: 20px;
+      font-size: 36px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .contract-card p {
+      margin-top: 16px;
+      font-size: 28px;
+      line-height: 1.4;
+      color: #cbd5e1;
+    }
+    .role-tag {
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.22);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #94a3b8;
+    }
+    .pipeline-bar {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 18px;
+      padding: 26px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      color: #f8fafc;
+    }
+    .arrow {
+      color: #00a3ff;
+      font-weight: 900;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-10" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">04 · CONTRATOS DE REPOSITORIO</span>
+          <span class="slide-num">09 / 13</span>
+        </div>
+        <h2 class="title">Contratos clave en VideoFactory</h2>
+      </div>
+
+      <div class="flow-row">
+        <div id="s10-c1" class="contract-card">
+          <div>
+            <div class="file-name">plan.md</div>
+            <h3>Fuente de verdad creativa</h3>
+            <p>Define la escaleta y el guion aprobado antes de iniciar el procesamiento de video.</p>
+          </div>
+          <div class="role-tag">Aprobado antes de Fase 2</div>
+        </div>
+
+        <div id="s10-c2" class="contract-card featured">
+          <div>
+            <div class="file-name">timeline.json</div>
+            <h3>Contrato técnico</h3>
+            <p>Conecta la salida de Python / FFmpeg / Whisper con la composición en React / Remotion.</p>
+          </div>
+          <div class="role-tag">Validado por validar_timeline.py</div>
+        </div>
+
+        <div id="s10-c3" class="contract-card">
+          <div>
+            <div class="file-name">insumos/ &amp; STATUS.md</div>
+            <h3>Aislamiento y estado</h3>
+            <p>Separa los archivos en <span style="font-family: 'JetBrains Mono', monospace;">insumos/&lt;proyecto&gt;/</span> y registra el avance por etapa.</p>
+          </div>
+          <div class="role-tag">Trazabilidad sin colisiones</div>
+        </div>
+      </div>
+
+      <div class="pipeline-bar">
+        <span>plan.md</span>
+        <span class="arrow">→</span>
+        <span>Python / FFmpeg / Whisper</span>
+        <span class="arrow">→</span>
+        <span style="color: #38bdf8; font-weight: 800;">timeline.json</span>
+        <span class="arrow">→</span>
+        <span>React / Remotion</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s10-c1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s10-c2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.fromTo("#s10-c3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-10"] = tl;
+  </script>
+</template>

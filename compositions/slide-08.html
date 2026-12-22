@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(0, 163, 255, 0.14), transparent 50%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 80px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+    .table-wrap {
+      background: rgba(12, 19, 36, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 24px;
+      overflow: hidden;
+      margin-top: 20px;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1.05fr 1.2fr 0.75fr 1.05fr 1.15fr;
+      gap: 20px;
+      padding: 28px 32px;
+      align-items: center;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.16);
+    }
+    .row:last-child {
+      border-bottom: none;
+    }
+    .row.head {
+      background: rgba(0, 163, 255, 0.14);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      color: #38bdf8;
+      padding: 22px 32px;
+    }
+    .row.data {
+      opacity: 0;
+    }
+    .col-name {
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .col-text {
+      font-size: 26px;
+      line-height: 1.35;
+      color: #cbd5e1;
+    }
+    .pill {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(0, 163, 255, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      line-height: 1.4;
+      color: #38bdf8;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-08" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">03 · ANATOMÍA DEL EQUIPO</span>
+          <span class="slide-num">07 / 13</span>
+        </div>
+        <h2 class="title">Agentes vs. Contratos vs. Bots</h2>
+      </div>
+
+      <div class="table-wrap">
+        <div class="row head">
+          <div>CONCEPTO</div>
+          <div>¿QUÉ ES?</div>
+          <div>ALCANCE</div>
+          <div>DÓNDE VIVE</div>
+          <div>EJEMPLO EN VIDEOFACTORY</div>
+        </div>
+
+        <div id="s08-r1" class="row data">
+          <div class="col-name">Agentes (Workers)</div>
+          <div class="col-text">Sesiones de LLM que ejecutan tareas puntuales en paralelo.</div>
+          <div><span class="pill">Temporal</span></div>
+          <div class="mono">Pestañas Orca (Antigravity, OpenCode)</div>
+          <div class="col-text">Análisis visual, guion, FFmpeg/Whisper, validación.</div>
+        </div>
+
+        <div id="s08-r2" class="row data">
+          <div class="col-name">Contratos por archivos</div>
+          <div class="col-text">Documentos compartidos que evitan que los agentes se pisen.</div>
+          <div><span class="pill">De proyecto</span></div>
+          <div class="mono">AGENTS.md, plan.md, timeline.json, STATUS.md</div>
+          <div class="col-text">Guion aprobado, contrato técnico y progreso.</div>
+        </div>
+
+        <div id="s08-r3" class="row data">
+          <div class="col-name">Bots</div>
+          <div class="col-text">Agentes persistentes con identidad, memoria y reglas reutilizables.</div>
+          <div><span class="pill">Permanente</span></div>
+          <div class="mono">Sección Bots en Orca (SOUL.md)</div>
+          <div class="col-text">BotDirector, BotQA, BotProducer.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s08-r1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s08-r2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.fromTo("#s08-r3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 5.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-08"] = tl;
+  </script>
+</template>

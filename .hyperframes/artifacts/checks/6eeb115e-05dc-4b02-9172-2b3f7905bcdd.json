@@ -1,0 +1,2620 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 15
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1463.19,
+          "top": 508.14,
+          "right": 1543.31,
+          "bottom": 540.71,
+          "width": 80.12,
+          "height": 32.57
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(1)",
+        "text": "ORCA",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 427.62,
+          "right": 1503.25,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1463.19,
+          "y": 508.14,
+          "width": 80.12,
+          "height": 32.57
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1420.19,
+          "top": 547.05,
+          "right": 1586.31,
+          "bottom": 567.86,
+          "width": 166.12,
+          "height": 20.81
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(3)",
+        "text": "Centro de control",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 538,
+          "right": 1503.25,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1420.19,
+          "y": 547.05,
+          "width": 166.12,
+          "height": 20.81
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1341.47,
+          "top": 429.43,
+          "right": 1393.6,
+          "bottom": 448.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(1)",
+        "text": "Gemini",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 427.62,
+          "right": 1503.25,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1341.47,
+          "y": 429.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(6)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1604.22,
+          "top": 429.43,
+          "right": 1673.71,
+          "bottom": 448.43,
+          "width": 69.49,
+          "height": 19
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(2)",
+        "text": "DeepSeek",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1503.25,
+          "top": 427.62,
+          "right": 1638.96,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1604.22,
+          "y": 429.43,
+          "width": 69.49,
+          "height": 19
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(7)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1319.31,
+          "top": 627.57,
+          "right": 1415.76,
+          "bottom": 651.1,
+          "width": 96.45,
+          "height": 23.53
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(3)",
+        "text": "Contratos",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 538,
+          "right": 1503.25,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1319.31,
+          "y": 627.57,
+          "width": 96.45,
+          "height": 23.53
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 7.778,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(9)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1617.13,
+          "top": 627.57,
+          "right": 1660.8,
+          "bottom": 651.1,
+          "width": 43.67,
+          "height": 23.53
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(4)",
+        "text": "Bots",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1503.25,
+          "top": 538,
+          "right": 1638.96,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1617.13,
+          "y": 627.57,
+          "width": 43.67,
+          "height": 23.53
+        },
+        "firstSeen": 7.778,
+        "lastSeen": 7.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.778
+        ]
+      }
+    ],
+    "duration": 140,
+    "samples": [
+      7.778,
+      23.333,
+      38.889,
+      54.444,
+      70,
+      85.556,
+      101.111,
+      116.667,
+      132.222,
+      139.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      7.778,
+      38.889,
+      70,
+      101.111,
+      132.222
+    ],
+    "checked": 60,
+    "passed": 60
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 17,
+    "infoCount": 12,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 9.82 s (0.00–9.82 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "seconds": 9.816,
+        "floorSeconds": 3,
+        "until": 9.816
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 19 text elements stay under it for 0.5 s or more, the smallest \"Gemini\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Gemini",
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1341.47,
+          "y": 429.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "time": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fontPx": 14.48,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+            "text": "Gemini",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(6)",
+            "text": "DeepSeek",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(8)",
+            "text": "plan / timeline",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(10)",
+            "text": "SOUL.md",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "Centro de control",
+            "fontPx": 16.29,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(3)",
+            "text": "Antigravity",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(5)",
+            "text": "OpenCode",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(7)",
+            "text": "Contratos",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(9)",
+            "text": "Bots",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "span.stack-label",
+            "text": "Stack de la demo:",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.badge > span:nth-of-type(2)",
+            "text": "CHARLA TÉCNICA + DEMO EN VIVO INTERACTIVA",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.duration-pill",
+            "text": "60 MINUTOS · 01 / 14",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(2)",
+            "text": "React",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(3)",
+            "text": "Remotion",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(4)",
+            "text": "FFmpeg / ffprobe",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(5)",
+            "text": "Whisper Flow",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(6)",
+            "text": "Python",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(7)",
+            "text": "Skills",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(1)",
+            "text": "ORCA",
+            "fontPx": 27.14,
+            "time": 0,
+            "seconds": 10.05
+          }
+        ]
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 140 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 12 text elements stay under it for 0.5 s or more, the smallest \"25 min\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "25 min",
+        "selector": "#s02-b3 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-02.html",
+        "bbox": {
+          "x": 842.47,
+          "y": 419.02,
+          "width": 78.62,
+          "height": 28.79
+        },
+        "time": 13.556,
+        "times": [
+          10.05,
+          10.05,
+          11.452,
+          11.452,
+          11.686,
+          11.686,
+          13.556,
+          13.556,
+          15.426,
+          15.426,
+          15.659,
+          15.659
+        ],
+        "fontPx": 21.84,
+        "floorPx": 28,
+        "seconds": 6.544,
+        "elements": [
+          {
+            "selector": "#s02-b3 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "25 min",
+            "fontPx": 21.84,
+            "time": 13.556,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s02-b1 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "5 min",
+            "fontPx": 22,
+            "time": 11.452,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s02-b2 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "12 min",
+            "fontPx": 22,
+            "time": 11.686,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s02-b4 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "8 min",
+            "fontPx": 22,
+            "time": 15.426,
+            "seconds": 4.674
+          },
+          {
+            "selector": "#s02-b5 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "10 min",
+            "fontPx": 22,
+            "time": 15.659,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s02-b3 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "17:00 – 42:00",
+            "fontPx": 23.82,
+            "time": 13.556,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#slide-02 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · AGENDA DE LA SESIÓN",
+            "fontPx": 24,
+            "time": 10.05,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-02 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "02 / 14",
+            "fontPx": 24,
+            "time": 10.05,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s02-b1 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "00:00 – 05:00",
+            "fontPx": 24,
+            "time": 11.452,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s02-b2 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "05:00 – 17:00",
+            "fontPx": 24,
+            "time": 11.686,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s02-b4 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "42:00 – 50:00",
+            "fontPx": 24,
+            "time": 15.426,
+            "seconds": 4.674
+          },
+          {
+            "selector": "#s02-b5 > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "50:00 – 60:00",
+            "fontPx": 24,
+            "time": 15.659,
+            "seconds": 4.441
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.97 s (15.89–19.87 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 15.893,
+        "seconds": 3.973,
+        "floorSeconds": 3,
+        "until": 19.866
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 11 text elements stay under it for 0.5 s or more, the smallest \"Reglas iniciales (olvidadas)\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reglas iniciales (olvidadas)",
+        "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-03.html",
+        "bbox": {
+          "x": 1349.37,
+          "y": 487.74,
+          "width": 234.06,
+          "height": 22
+        },
+        "time": 20.1,
+        "times": [
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1,
+          20.1
+        ],
+        "fontPx": 18.33,
+        "floorPx": 28,
+        "seconds": 10.051,
+        "elements": [
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "Reglas iniciales (olvidadas)",
+            "fontPx": 18.33,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(3)",
+            "text": "Arquitectura + Código + UI",
+            "fontPx": 18.33,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(4)",
+            "text": "Logs + Errores + Reintentos",
+            "fontPx": 18.33,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(1)",
+            "text": "VENTANA ÚNICA SATURADA",
+            "fontPx": 20.17,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(5)",
+            "text": "EJECUCIÓN EN FILA INDIA",
+            "fontPx": 20.17,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(6)",
+            "text": "Paso 1",
+            "fontPx": 20.17,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(7)",
+            "text": "Paso 2",
+            "fontPx": 20.17,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "div.diagram-box > svg:nth-of-type(1) > text:nth-of-type(8)",
+            "text": "Paso 3",
+            "fontPx": 20.17,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#slide-03 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · EL PROBLEMA (1/2)",
+            "fontPx": 24,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#slide-03 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "03 / 14",
+            "fontPx": 24,
+            "time": 20.1,
+            "seconds": 10.051
+          },
+          {
+            "selector": "p.diagram-caption",
+            "text": "Un único hilo acumula ruido y bloquea el avance.",
+            "fontPx": 24,
+            "time": 20.1,
+            "seconds": 10.051
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 25.943 to 29.917 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 25.943,
+        "until": 29.917
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"02 · EL PROBLEMA (2/2)\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "02 · EL PROBLEMA (2/2)",
+        "selector": "#slide-04 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-04.html",
+        "bbox": {
+          "x": 100,
+          "y": 80,
+          "width": 359.05,
+          "height": 31
+        },
+        "time": 30.15,
+        "times": [
+          30.15,
+          30.15,
+          31.553,
+          33.656,
+          35.526
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 10.051,
+        "elements": [
+          {
+            "selector": "#slide-04 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · EL PROBLEMA (2/2)",
+            "fontPx": 24,
+            "time": 30.15,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#slide-04 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "04 / 14",
+            "fontPx": 24,
+            "time": 30.15,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#s04-c1 > div:nth-of-type(2)",
+            "text": "Costo vs. Calidad",
+            "fontPx": 24,
+            "time": 31.553,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s04-c2 > div:nth-of-type(2)",
+            "text": "Sin límites de capa",
+            "fontPx": 24,
+            "time": 33.656,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s04-c3 > div:nth-of-type(2)",
+            "text": "Cero reutilización",
+            "fontPx": 24,
+            "time": 35.526,
+            "seconds": 4.675
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 35.993 to 39.967 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 35.993,
+        "until": 39.967
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"UI · CLI · Workspaces · Estados · Per...\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "UI · CLI · Workspaces · Estados · Permisos",
+        "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-05.html",
+        "bbox": {
+          "x": 1165.54,
+          "y": 554.11,
+          "width": 435.29,
+          "height": 22.07
+        },
+        "time": 43.706,
+        "times": [
+          40.2,
+          40.2,
+          43.706,
+          43.706,
+          43.706,
+          43.706,
+          43.706,
+          43.706,
+          43.706,
+          43.706
+        ],
+        "fontPx": 17.27,
+        "floorPx": 28,
+        "seconds": 6.311,
+        "elements": [
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "UI · CLI · Workspaces · Estados · Permisos",
+            "fontPx": 17.27,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(4)",
+            "text": "Gemini Helium",
+            "fontPx": 17.27,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(5)",
+            "text": "Gemini Hydrogen",
+            "fontPx": 17.27,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(7)",
+            "text": "DeepSeek V4.1 Flash",
+            "fontPx": 17.27,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(9)",
+            "text": "AGENTS.md · API.md · plan.md · STATUS.md",
+            "fontPx": 18.23,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(3)",
+            "text": "Antigravity",
+            "fontPx": 23.03,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(6)",
+            "text": "OpenCode",
+            "fontPx": 23.03,
+            "time": 43.706,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#slide-05 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · CONCEPTOS CLAVE",
+            "fontPx": 24,
+            "time": 40.2,
+            "seconds": 9.817
+          },
+          {
+            "selector": "#slide-05 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "05 / 14",
+            "fontPx": 24,
+            "time": 40.2,
+            "seconds": 9.817
+          },
+          {
+            "selector": "#s05-diag > svg:nth-of-type(1) > text:nth-of-type(8)",
+            "text": "Repositorio único + Contratos",
+            "fontPx": 24.95,
+            "time": 43.706,
+            "seconds": 6.311
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 43.94 to 49.783 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 43.94,
+        "until": 49.783
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"03 · FUNCIONES BÁSICAS\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "03 · FUNCIONES BÁSICAS",
+        "selector": "#slide-06 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-06.html",
+        "bbox": {
+          "x": 100,
+          "y": 80,
+          "width": 359.05,
+          "height": 31
+        },
+        "time": 50.017,
+        "times": [
+          50.017,
+          50.017,
+          51.653,
+          51.653,
+          51.653,
+          51.653,
+          53.523,
+          53.523,
+          53.523,
+          53.523
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "#slide-06 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · FUNCIONES BÁSICAS",
+            "fontPx": 24,
+            "time": 50.017,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-06 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "06 / 14",
+            "fontPx": 24,
+            "time": 50.017,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s06-g1 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Gemini Helium",
+            "fontPx": 24,
+            "time": 51.653,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s06-g1 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Hydrogen",
+            "fontPx": 24,
+            "time": 51.653,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s06-g1 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "DeepSeek V4.1 Flash",
+            "fontPx": 24,
+            "time": 51.653,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s06-g1 > div:nth-of-type(3) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "orca agent launch",
+            "fontPx": 24,
+            "time": 51.653,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s06-g2 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "AGENTS.md",
+            "fontPx": 24,
+            "time": 53.523,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s06-g2 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "API.md",
+            "fontPx": 24,
+            "time": 53.523,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s06-g2 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "plan.md",
+            "fontPx": 24,
+            "time": 53.523,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s06-g2 > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "STATUS.md",
+            "fontPx": 24,
+            "time": 53.523,
+            "seconds": 6.544
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 53.99 to 59.833 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 53.99,
+        "until": 59.833
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 8 text elements stay under it for 0.5 s or more, the smallest \"03 · ANALOGÍA PARA LA CHARLA\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "03 · ANALOGÍA PARA LA CHARLA",
+        "selector": "#slide-07 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-07.html",
+        "bbox": {
+          "x": 100,
+          "y": 80,
+          "width": 456.97,
+          "height": 31
+        },
+        "time": 60.067,
+        "times": [
+          60.067,
+          60.067,
+          61.703,
+          61.703,
+          63.573,
+          63.573,
+          65.676,
+          65.676
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "#slide-07 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · ANALOGÍA PARA LA CHARLA",
+            "fontPx": 24,
+            "time": 60.067,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-07 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "07 / 14",
+            "fontPx": 24,
+            "time": 60.067,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s07-p1 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · EJECUCIÓN",
+            "fontPx": 24,
+            "time": 61.703,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s07-p1 > div:nth-of-type(2)",
+            "text": "Alcance: Temporal",
+            "fontPx": 24,
+            "time": 61.703,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s07-p2 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · ALINEACIÓN",
+            "fontPx": 24,
+            "time": 63.573,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s07-p2 > div:nth-of-type(2)",
+            "text": "Alcance: De proyecto",
+            "fontPx": 24,
+            "time": 63.573,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s07-p3 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · CRITERIO",
+            "fontPx": 24,
+            "time": 65.676,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s07-p3 > div:nth-of-type(2)",
+            "text": "Alcance: Permanente",
+            "fontPx": 24,
+            "time": 65.676,
+            "seconds": 4.441
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 65.91 to 69.883 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 65.91,
+        "until": 69.883
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 19 text elements stay under it for 0.5 s or more, the smallest \"CONCEPTO\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "CONCEPTO",
+        "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-08.html",
+        "bbox": {
+          "x": 133,
+          "y": 461.16,
+          "width": 105.61,
+          "height": 29
+        },
+        "time": 70.117,
+        "times": [
+          70.117,
+          70.117,
+          70.117,
+          70.117,
+          70.117,
+          70.117,
+          70.117,
+          71.519,
+          71.519,
+          71.519,
+          71.519,
+          73.623,
+          73.623,
+          73.623,
+          73.623,
+          75.726,
+          75.726,
+          75.726,
+          75.726
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "CONCEPTO",
+            "fontPx": 22,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "¿QUÉ ES?",
+            "fontPx": 22,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "ALCANCE",
+            "fontPx": 22,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.row.head > div:nth-of-type(4)",
+            "text": "DÓNDE VIVE",
+            "fontPx": 22,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.row.head > div:nth-of-type(5)",
+            "text": "EJEMPLO EN VIDEOFACTORY",
+            "fontPx": 22,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s08-r1 > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Temporal",
+            "fontPx": 22,
+            "time": 71.519,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s08-r1 > div:nth-of-type(4)",
+            "text": "Pestañas Orca (Antigravity, OpenCode)",
+            "fontPx": 22,
+            "time": 71.519,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s08-r2 > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "De proyecto",
+            "fontPx": 22,
+            "time": 73.623,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s08-r2 > div:nth-of-type(4)",
+            "text": "AGENTS.md, plan.md, timeline.json, STATUS.md",
+            "fontPx": 22,
+            "time": 73.623,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s08-r3 > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Permanente",
+            "fontPx": 22,
+            "time": 75.726,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s08-r3 > div:nth-of-type(4)",
+            "text": "Sección Bots en Orca (SOUL.md)",
+            "fontPx": 22,
+            "time": 75.726,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · ANATOMÍA DEL EQUIPO",
+            "fontPx": 24,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-08 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "08 / 14",
+            "fontPx": 24,
+            "time": 70.117,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s08-r1 > div:nth-of-type(2)",
+            "text": "Sesiones de LLM que ejecutan tareas puntuales en paralelo.",
+            "fontPx": 26,
+            "time": 71.519,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s08-r1 > div:nth-of-type(5)",
+            "text": "Análisis visual, guion, FFmpeg/Whisper, validación.",
+            "fontPx": 26,
+            "time": 71.519,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s08-r2 > div:nth-of-type(2)",
+            "text": "Documentos compartidos que evitan que los agentes se pisen.",
+            "fontPx": 26,
+            "time": 73.623,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s08-r2 > div:nth-of-type(5)",
+            "text": "Guion aprobado, contrato técnico y progreso.",
+            "fontPx": 26,
+            "time": 73.623,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s08-r3 > div:nth-of-type(2)",
+            "text": "Agentes persistentes con identidad, memoria y reglas reutilizables.",
+            "fontPx": 26,
+            "time": 75.726,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s08-r3 > div:nth-of-type(5)",
+            "text": "BotDirector, BotQA, BotProducer.",
+            "fontPx": 26,
+            "time": 75.726,
+            "seconds": 4.441
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 75.96 to 79.933 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 75.96,
+        "until": 79.933
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 22 text elements stay under it for 0.5 s or more, the smallest \"ORQUESTADOR (SKILL) · orca-video-orch...\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ORQUESTADOR (SKILL) · orca-video-orchestrator",
+        "selector": "div.layer-orch > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-09.html",
+        "bbox": {
+          "x": 157,
+          "y": 288,
+          "width": 594,
+          "height": 29
+        },
+        "time": 80.167,
+        "times": [
+          80.167,
+          80.167,
+          80.167,
+          80.167,
+          80.167,
+          80.167,
+          80.167,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          81.569,
+          83.673,
+          83.673,
+          83.673,
+          83.673,
+          85.543,
+          85.543
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "div.layer-orch > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "ORQUESTADOR (SKILL) · orca-video-orchestrator",
+            "fontPx": 22,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "WORKERS COGNITIVOS · Antigravity",
+            "fontPx": 22,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "WORKERS CLI RÁPIDOS · OpenCode",
+            "fontPx": 22,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-bots > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "BOTS PERSISTENTES · SOUL.md",
+            "fontPx": 22,
+            "time": 83.673,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#slide-09 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04 · CASO PRÁCTICO: VIDEOFACTORY",
+            "fontPx": 24,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-09 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "09 / 14",
+            "fontPx": 24,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.layer-orch > div:nth-of-type(2)",
+            "text": "Antigravity · Gemini Helium",
+            "fontPx": 24,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s09-bots > div:nth-of-type(2)",
+            "text": "Mixto (SOUL.md)",
+            "fontPx": 24,
+            "time": 83.673,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s09-foot",
+            "text": "Stack integrado:",
+            "fontPx": 26,
+            "time": 85.543,
+            "seconds": 4.674
+          },
+          {
+            "selector": "#s09-foot > strong:nth-of-type(1)",
+            "text": "React · Remotion · FFmpeg/ffprobe · Whisper Flow · Python · Skills",
+            "fontPx": 26,
+            "time": 85.543,
+            "seconds": 4.674
+          },
+          {
+            "selector": "div.layer-orch > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Supervisa el flujo completo y actualiza y .",
+            "fontPx": 27,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.layer-orch > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "plan.md",
+            "fontPx": 27,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "div.layer-orch > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "STATUS.md",
+            "fontPx": 27,
+            "time": 80.167,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "redactan la escaleta (), definen y ajustan React/Remotion.",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(1) > p:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Gemini Helium / Hydrogen:",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "plan.md",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "div.worker-card > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "timeline.json",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "inventario, FFmpeg/ffprobe, silencios, Whisper Flow y .",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(2) > p:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "DeepSeek V4.1 Flash:",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-workers > div:nth-of-type(2) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "validar_timeline.py",
+            "fontPx": 27,
+            "time": 81.569,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s09-bots > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Estilo de edición, checklist editorial previo a y seguimiento de carpetas.",
+            "fontPx": 27,
+            "time": 83.673,
+            "seconds": 6.544
+          },
+          {
+            "selector": "#s09-bots > div:nth-of-type(1) > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "preview_540p.mp4",
+            "fontPx": 27,
+            "time": 83.673,
+            "seconds": 6.544
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 86.01 to 89.983 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 86.01,
+        "until": 89.983
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"Aprobado antes de Fase 2\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Aprobado antes de Fase 2",
+        "selector": "#s10-c1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-10.html",
+        "bbox": {
+          "x": 135,
+          "y": 714.29,
+          "width": 316.81,
+          "height": 29
+        },
+        "time": 91.619,
+        "times": [
+          90.217,
+          90.217,
+          90.217,
+          90.217,
+          90.217,
+          90.217,
+          91.619,
+          93.723,
+          95.593
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 8.415,
+        "elements": [
+          {
+            "selector": "#s10-c1 > div:nth-of-type(2)",
+            "text": "Aprobado antes de Fase 2",
+            "fontPx": 22,
+            "time": 91.619,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s10-c2 > div:nth-of-type(2)",
+            "text": "Validado por validar_timeline.py",
+            "fontPx": 22,
+            "time": 93.723,
+            "seconds": 6.311
+          },
+          {
+            "selector": "#s10-c3 > div:nth-of-type(2)",
+            "text": "Trazabilidad sin colisiones",
+            "fontPx": 22,
+            "time": 95.593,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#slide-10 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04 · CONTRATOS DE REPOSITORIO",
+            "fontPx": 24,
+            "time": 90.217,
+            "seconds": 9.817
+          },
+          {
+            "selector": "#slide-10 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "10 / 14",
+            "fontPx": 24,
+            "time": 90.217,
+            "seconds": 9.817
+          },
+          {
+            "selector": "div.pipeline-bar > span:nth-of-type(1)",
+            "text": "plan.md",
+            "fontPx": 26,
+            "time": 90.217,
+            "seconds": 9.817
+          },
+          {
+            "selector": "div.pipeline-bar > span:nth-of-type(3)",
+            "text": "Python / FFmpeg / Whisper",
+            "fontPx": 26,
+            "time": 90.217,
+            "seconds": 9.817
+          },
+          {
+            "selector": "div.pipeline-bar > span:nth-of-type(5)",
+            "text": "timeline.json",
+            "fontPx": 26,
+            "time": 90.217,
+            "seconds": 9.817
+          },
+          {
+            "selector": "div.pipeline-bar > span:nth-of-type(7)",
+            "text": "React / Remotion",
+            "fontPx": 26,
+            "time": 90.217,
+            "seconds": 9.817
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 96.06 to 99.8 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 96.06,
+        "until": 99.8
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 24 text elements stay under it for 0.5 s or more, the smallest \"MIN 00 – 05\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "MIN 00 – 05",
+        "selector": "#s11-1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-11.html",
+        "bbox": {
+          "x": 155,
+          "y": 374.35,
+          "width": 145.2,
+          "height": 29
+        },
+        "time": 101.669,
+        "times": [
+          100.033,
+          100.033,
+          101.669,
+          101.669,
+          101.669,
+          101.669,
+          101.669,
+          101.669,
+          101.669,
+          101.669,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          103.539,
+          105.643,
+          105.643,
+          105.643,
+          105.643,
+          105.643
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 8.415,
+        "elements": [
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "MIN 00 – 05",
+            "fontPx": 22,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(2)",
+            "text": "Input del público",
+            "fontPx": 22,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "MIN 05 – 17",
+            "fontPx": 22,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(2)",
+            "text": "Micro-Q&A en vivo",
+            "fontPx": 22,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-3 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "MIN 17 – 25",
+            "fontPx": 22,
+            "time": 105.643,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s11-3 > div:nth-of-type(2)",
+            "text": "Ajuste en vivo",
+            "fontPx": 22,
+            "time": 105.643,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#slide-11 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05 · DEMO EN VIVO INTERACTIVA (SIN SLIDES)",
+            "fontPx": 24,
+            "time": 100.033,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#slide-11 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "11 / 14",
+            "fontPx": 24,
+            "time": 100.033,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Abrir workspace de y lanzar .",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "VideoFactory",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "orca-video-orchestrator",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Preguntar al público el deseado antes de aprobar .",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > strong:nth-of-type(1)",
+            "text": "tono o gancho",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-1 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "plan.md",
+            "fontPx": 27,
+            "time": 101.669,
+            "seconds": 8.415
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Mostrar barra lateral de estados mientras corren FFmpeg, silencios, Whisper y .",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "validar_timeline.py",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Explicar , y ().",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "BotDirector",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "BotQA",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "BotProducer",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-2 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(4)",
+            "text": "SOUL.md",
+            "fontPx": 27,
+            "time": 103.539,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s11-3 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Mostrar / vista React + Remotion y validación técnica.",
+            "fontPx": 27,
+            "time": 105.643,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s11-3 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "preview_540p.mp4",
+            "fontPx": 27,
+            "time": 105.643,
+            "seconds": 4.441
+          },
+          {
+            "selector": "#s11-3 > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Pedir un ajuste concreto al público (ritmo, texto, subtítulo o zoom) y re-ejecutar solo la parte afectada.",
+            "fontPx": 27,
+            "time": 105.643,
+            "seconds": 4.441
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 105.876 to 109.85 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 105.876,
+        "until": 109.85
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 35 text elements stay under it for 0.5 s or more, the smallest \"git worktree\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "git worktree",
+        "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(3) > strong:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-12.html",
+        "bbox": {
+          "x": 163.7,
+          "y": 663,
+          "width": 158.41,
+          "height": 29
+        },
+        "time": 111.72,
+        "times": [
+          110.083,
+          110.083,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          111.72,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589,
+          113.589
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 8.414,
+        "elements": [
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(3) > strong:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "git worktree",
+            "fontPx": 22,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(7) > span:nth-of-type(1)",
+            "text": "SOUL.md",
+            "fontPx": 22,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "AGENTS.md",
+            "fontPx": 22,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "plan.md",
+            "fontPx": 22,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "timeline.json",
+            "fontPx": 22,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "SOUL.md",
+            "fontPx": 22,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "STATUS.md",
+            "fontPx": 22,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#slide-12 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "06 · LECCIONES APRENDIDAS",
+            "fontPx": 24,
+            "time": 110.083,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#slide-12 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "12 / 14",
+            "fontPx": 24,
+            "time": 110.083,
+            "seconds": 10.051
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "ventana limpia y enfocada por worker.",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Independencia de contexto:",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "reducción real de tiempos en flujos multicapa.",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(2) > strong:nth-of-type(1)",
+            "text": "Tareas paralelas:",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "aislamiento de ramas/carpetas sin colisiones.",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(4)",
+            "text": "entornos reproducibles para herramientas CLI (FFmpeg, Python, tests).",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(4) > strong:nth-of-type(1)",
+            "text": "Contenedores:",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(5)",
+            "text": "potentes para dirección/UI y rápidos/gratuitos para CLI y QA.",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(5) > strong:nth-of-type(1)",
+            "text": "Mix de modelos:",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(6)",
+            "text": "quien construye no es quien valida.",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(6) > strong:nth-of-type(1)",
+            "text": "Sin \"ceguera de autor\":",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(7)",
+            "text": "roles persistentes con .",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-pros > ul:nth-of-type(1) > li:nth-of-type(7) > strong:nth-of-type(1)",
+            "text": "Memoria reutilizable:",
+            "fontPx": 25,
+            "time": 111.72,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "diseñar roles, contratos (, , ) y .",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Complejidad inicial:",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "en cambios pequeños el flujo directo es más rápido.",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(2) > strong:nth-of-type(1)",
+            "text": "Innecesario en tareas simples:",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "lectura repetida de contratos/handoffs y MCP.",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "Mayor consumo de tokens:",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(3) > em:nth-of-type(1)",
+            "text": "tool schemas",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(4)",
+            "text": "solo se amortiza en tareas medianas o grandes.",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(4) > strong:nth-of-type(1)",
+            "text": "Tiempo de arranque (overhead):",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(5)",
+            "text": "si los contratos no son claros o los permisos son muy abiertos.",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(5) > strong:nth-of-type(1)",
+            "text": "Riesgo de sobrescritura:",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(6)",
+            "text": "revisar varios logs/estados () en vez de un historial lineal.",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s12-cons > ul:nth-of-type(1) > li:nth-of-type(6) > strong:nth-of-type(1)",
+            "text": "Depuración distribuida:",
+            "fontPx": 25,
+            "time": 113.589,
+            "seconds": 6.545
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 114.057 to 119.9 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 114.057,
+        "until": 119.9
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 21 text elements stay under it for 0.5 s or more, the smallest \"06 · MATRIZ DE DECISIÓN\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "06 · MATRIZ DE DECISIÓN",
+        "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-13.html",
+        "bbox": {
+          "x": 100,
+          "y": 76,
+          "width": 375.38,
+          "height": 31
+        },
+        "time": 120.134,
+        "times": [
+          120.134,
+          120.134,
+          120.134,
+          120.134,
+          120.134,
+          121.536,
+          121.536,
+          121.536,
+          121.536,
+          121.536,
+          123.639,
+          123.639,
+          123.639,
+          123.639,
+          123.639,
+          123.639,
+          123.639,
+          125.509,
+          125.509,
+          125.509,
+          125.509
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 10.05,
+        "elements": [
+          {
+            "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "06 · MATRIZ DE DECISIÓN",
+            "fontPx": 24,
+            "time": 120.134,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "13 / 14",
+            "fontPx": 24,
+            "time": 120.134,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "CRITERIO",
+            "fontPx": 24,
+            "time": 120.134,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "FLUJO DIRECTO (1 AGENTE)",
+            "fontPx": 24,
+            "time": 120.134,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#slide-13 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "ORCA (MULTIAGENTE)",
+            "fontPx": 24,
+            "time": 120.134,
+            "seconds": 10.05
+          },
+          {
+            "selector": "#s13-g1 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Fixes rápidos, tareas simples",
+            "fontPx": 26,
+            "time": 121.536,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s13-g1 > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Proyectos multicapa (, Full-Stack)",
+            "fontPx": 26,
+            "time": 121.536,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s13-g1 > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "VideoFactory",
+            "fontPx": 26,
+            "time": 121.536,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s13-g1 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Se satura y mezcla roles",
+            "fontPx": 26,
+            "time": 121.536,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s13-g1 > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Limpio e independiente por sesión",
+            "fontPx": 26,
+            "time": 121.536,
+            "seconds": 8.648
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Secuencial",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Paralela ( / contenedores)",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "worktrees",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Uno solo para todo",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Mix por rol ( + )",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g2 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Gemini",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "div.orca > span:nth-of-type(2)",
+            "text": "OpenCode DeepSeek",
+            "fontPx": 26,
+            "time": 123.639,
+            "seconds": 6.545
+          },
+          {
+            "selector": "#s13-g3 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Bajo en tareas cortas",
+            "fontPx": 26,
+            "time": 125.509,
+            "seconds": 4.675
+          },
+          {
+            "selector": "#s13-g3 > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Mayor por contratos/MCP (optimizable con modelos free)",
+            "fontPx": 26,
+            "time": 125.509,
+            "seconds": 4.675
+          },
+          {
+            "selector": "#s13-g3 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Mínima",
+            "fontPx": 26,
+            "time": 125.509,
+            "seconds": 4.675
+          },
+          {
+            "selector": "#s13-g3 > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Media / Alta",
+            "fontPx": 26,
+            "time": 125.509,
+            "seconds": 4.675
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 125.977 to 129.95 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 125.977,
+        "until": 129.95
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"07 · CIERRE Y PREGUNTAS\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "07 · CIERRE Y PREGUNTAS",
+        "selector": "#slide-14 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-14.html",
+        "bbox": {
+          "x": 100,
+          "y": 80,
+          "width": 375.38,
+          "height": 31
+        },
+        "time": 130.184,
+        "times": [
+          130.184,
+          130.184,
+          131.586,
+          131.586,
+          131.586,
+          131.586
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 9.816,
+        "elements": [
+          {
+            "selector": "#slide-14 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "07 · CIERRE Y PREGUNTAS",
+            "fontPx": 24,
+            "time": 130.184,
+            "seconds": 9.816
+          },
+          {
+            "selector": "#slide-14 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "14 / 14",
+            "fontPx": 24,
+            "time": 130.184,
+            "seconds": 9.816
+          },
+          {
+            "selector": "div.contracts-row > span:nth-of-type(1)",
+            "text": "AGENTS.md",
+            "fontPx": 26,
+            "time": 131.586,
+            "seconds": 8.414
+          },
+          {
+            "selector": "div.contracts-row > span:nth-of-type(2)",
+            "text": "plan.md",
+            "fontPx": 26,
+            "time": 131.586,
+            "seconds": 8.414
+          },
+          {
+            "selector": "div.contracts-row > span:nth-of-type(3)",
+            "text": "timeline.json",
+            "fontPx": 26,
+            "time": 131.586,
+            "seconds": 8.414
+          },
+          {
+            "selector": "div.contracts-row > span:nth-of-type(4)",
+            "text": "STATUS.md",
+            "fontPx": 26,
+            "time": 131.586,
+            "seconds": 8.414
+          }
+        ]
+      },
+      {
+        "code": "hold_unverified",
+        "severity": "info",
+        "message": "Could not verify stillness from 133.923 to 137 s because the check reached its 30 s replay budget. Inspect this span in preview.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 133.923,
+        "until": 137
+      }
+    ],
+    "enabled": true,
+    "step": 0.23399999999999466,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

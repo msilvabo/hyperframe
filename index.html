@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Orquestación Multiagente con Orca — Caso práctico con VideoFactory</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #060a14;
+        font-family: "Inter", sans-serif;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          {
+            "sceneId": "slide-01",
+            "notes": "Dar la bienvenida. Aclarar el formato: contexto y arquitectura, seguidos de la demo en vivo dentro de Orca (sin diapositivas) con participación directa del público."
+          },
+          {
+            "sceneId": "slide-03",
+            "fragments": [12.0, 14.0, 16.0],
+            "notes": "Preguntar quién ha sufrido que un agente olvide reglas iniciales tras muchos mensajes de logs (Context Bloat). Explicar la 'ceguera de autor': quien escribe el código no debería ser el único que lo valida."
+          },
+          {
+            "sceneId": "slide-04",
+            "fragments": [22.0, 24.0, 26.0],
+            "notes": "Cerrar el diagnóstico del problema: usar un solo modelo para todo desperdicia cuota o baja la calidad; sin fronteras claras hay riesgo de sobrescritura y cada proyecto empieza sin memoria."
+          },
+          {
+            "sceneId": "slide-05",
+            "fragments": [32.0, 34.0],
+            "notes": "Definir Orca con precisión: no reemplaza a los modelos, es el centro de control para orquestar múltiples agentes en paralelo dentro de un mismo repositorio integrando distintos proveedores."
+          },
+          {
+            "sceneId": "slide-06",
+            "fragments": [42.0, 44.0],
+            "notes": "Repasar las funciones básicas: Antigravity + OpenCode, workspaces paralelos con barra lateral de estados en tiempo real, lanzamiento por UI o CLI (orca agent launch), contratos, Bots (SOUL.md) y control de permisos."
+          },
+          {
+            "sceneId": "slide-07",
+            "fragments": [52.0, 54.0, 56.0],
+            "notes": "Usar la analogía de la productora audiovisual como ancla mental: Agentes = ejecutores por proyecto, Contratos = guion técnico / pizarra, Bots = staff fijo con criterio propio."
+          },
+          {
+            "sceneId": "slide-08",
+            "fragments": [62.0, 64.0, 66.0],
+            "notes": "Aterrizar la diferencia de alcance: los Agentes son temporales, los Contratos viven en el proyecto y los Bots son permanentes entre proyectos (BotDirector, BotQA, BotProducer)."
+          },
+          {
+            "sceneId": "slide-09",
+            "fragments": [72.0, 74.0, 76.0],
+            "notes": "Explicar la arquitectura real de VideoFactory: orca-video-orchestrator (Gemini Helium), Workers Cognitivos (Antigravity), Workers CLI Rápidos (OpenCode DeepSeek V4.1 Flash) y Bots Persistentes (SOUL.md)."
+          },
+          {
+            "sceneId": "slide-10",
+            "fragments": [82.0, 84.0, 86.0],
+            "notes": "Enfatizar que timeline.json es la frontera exacta entre Python/FFmpeg/Whisper y React/Remotion. plan.md es la fuente de verdad creativa; insumos/<proyecto>/ y STATUS.md aíslan archivos y estado."
+          },
+          {
+            "sceneId": "slide-11",
+            "fragments": [92.0, 94.0, 96.0],
+            "notes": "Preparar la transición a la demo en vivo (sin slides). Recordar las 3 interacciones: elegir tono/gancho antes de aprobar plan.md, micro-Q&A mientras corren los workers CLI, y ajuste en vivo sobre preview_540p.mp4."
+          },
+          {
+            "sceneId": "slide-12",
+            "fragments": [102.0, 104.0],
+            "notes": "Balance honesto tras la demo: destacar el aislamiento con git worktree, contenedores y mix de modelos, pero también la complejidad inicial, mayor consumo de tokens y depuración distribuida."
+          },
+          {
+            "sceneId": "slide-13",
+            "fragments": [112.0, 114.0, 116.0],
+            "notes": "Guía práctica de decisión: para fixes rápidos usar flujo directo (1 agente); para proyectos multicapa como VideoFactory o Full-Stack, usar Orca."
+          },
+          {
+            "sceneId": "slide-14",
+            "fragments": [122.0, 124.0],
+            "notes": "Dejar esta diapositiva fija durante el Q&A. Reforzar las dos ideas finales: no usar multiagentes por moda y que el secreto está en los contratos por archivos."
+          }
+        ]
+      }
+    </script>
+
+    <div
+      id="root"
+      data-composition-id="root"
+      data-start="0"
+      data-duration="130"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="slide-01"
+        class="clip"
+        data-composition-id="slide-01"
+        data-composition-src="compositions/slide-01.html"
+        data-start="0"
+        data-duration="10"
+        data-label="01 · Portada"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-03"
+        class="clip"
+        data-composition-id="slide-03"
+        data-composition-src="compositions/slide-03.html"
+        data-start="10"
+        data-duration="10"
+        data-label="02 · El problema (1/2)"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-04"
+        class="clip"
+        data-composition-id="slide-04"
+        data-composition-src="compositions/slide-04.html"
+        data-start="20"
+        data-duration="10"
+        data-label="03 · El problema (2/2)"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-05"
+        class="clip"
+        data-composition-id="slide-05"
+        data-composition-src="compositions/slide-05.html"
+        data-start="30"
+        data-duration="10"
+        data-label="04 · ¿Qué es Orca?"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-06"
+        class="clip"
+        data-composition-id="slide-06"
+        data-composition-src="compositions/slide-06.html"
+        data-start="40"
+        data-duration="10"
+        data-label="05 · Funciones básicas de Orca"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-07"
+        class="clip"
+        data-composition-id="slide-07"
+        data-composition-src="compositions/slide-07.html"
+        data-start="50"
+        data-duration="10"
+        data-label="06 · Analogía: Productora audiovisual"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-08"
+        class="clip"
+        data-composition-id="slide-08"
+        data-composition-src="compositions/slide-08.html"
+        data-start="60"
+        data-duration="10"
+        data-label="07 · Agentes vs. Contratos vs. Bots"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-09"
+        class="clip"
+        data-composition-id="slide-09"
+        data-composition-src="compositions/slide-09.html"
+        data-start="70"
+        data-duration="10"
+        data-label="08 · Arquitectura de VideoFactory"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-10"
+        class="clip"
+        data-composition-id="slide-10"
+        data-composition-src="compositions/slide-10.html"
+        data-start="80"
+        data-duration="10"
+        data-label="09 · Contratos clave en VideoFactory"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-11"
+        class="clip"
+        data-composition-id="slide-11"
+        data-composition-src="compositions/slide-11.html"
+        data-start="90"
+        data-duration="10"
+        data-label="10 · Demo en vivo interactiva"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-12"
+        class="clip"
+        data-composition-id="slide-12"
+        data-composition-src="compositions/slide-12.html"
+        data-start="100"
+        data-duration="10"
+        data-label="11 · Pros y Contras de Orca"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-13"
+        class="clip"
+        data-composition-id="slide-13"
+        data-composition-src="compositions/slide-13.html"
+        data-start="110"
+        data-duration="10"
+        data-label="12 · Flujo Directo vs. Orca"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+
+      <div
+        id="slide-14"
+        class="clip"
+        data-composition-id="slide-14"
+        data-composition-src="compositions/slide-14.html"
+        data-start="120"
+        data-duration="10"
+        data-label="13 · Cierre y Q&A"
+        data-width="1920"
+        data-height="1080"
+        data-track-index="0"
+        data-track-kind="graphics"
+      ></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.to({}, { duration: 130 });
+      window.__timelines["root"] = tl;
+    </script>
+  </body>
+</html>

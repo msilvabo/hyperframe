@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 60%, rgba(0, 163, 255, 0.16), transparent 55%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 80px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 24px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      margin-top: 16px;
+    }
+    .pillar {
+      background: rgba(12, 19, 36, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 24px;
+      padding: 44px 36px;
+      min-height: 530px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+    }
+    .pillar.center {
+      border: 2px solid #00a3ff;
+      background: linear-gradient(180deg, rgba(0, 163, 255, 0.16), rgba(12, 19, 36, 0.95));
+    }
+    .role-badge {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: rgba(0, 163, 255, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    .pillar h3 {
+      margin-top: 28px;
+      font-size: 46px;
+      font-weight: 900;
+      color: #ffffff;
+    }
+    .equals {
+      margin-top: 20px;
+      font-size: 36px;
+      font-weight: 700;
+      color: #38bdf8;
+      line-height: 1.3;
+    }
+    .desc {
+      margin-top: 20px;
+      font-size: 30px;
+      line-height: 1.4;
+      color: #cbd5e1;
+    }
+    .scope {
+      padding-top: 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.22);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-07" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">03 · ANALOGÍA PARA LA CHARLA</span>
+          <span class="slide-num">06 / 13</span>
+        </div>
+        <h2 class="title">Como una productora audiovisual</h2>
+      </div>
+
+      <div class="pillars">
+        <div id="s07-p1" class="pillar">
+          <div>
+            <span class="role-badge">01 · EJECUCIÓN</span>
+            <h3>Agentes</h3>
+            <div class="equals">= Ejecutores por proyecto</div>
+            <p class="desc">Sesiones puntuales que entran, ejecutan su parte del trabajo en paralelo y terminan.</p>
+          </div>
+          <div class="scope">Alcance: Temporal</div>
+        </div>
+
+        <div id="s07-p2" class="pillar center">
+          <div>
+            <span class="role-badge">02 · ALINEACIÓN</span>
+            <h3>Contratos</h3>
+            <div class="equals">= Guion técnico / Pizarra</div>
+            <p class="desc">Documentos compartidos en el repositorio que evitan que los agentes se pisen entre sí.</p>
+          </div>
+          <div class="scope">Alcance: De proyecto</div>
+        </div>
+
+        <div id="s07-p3" class="pillar">
+          <div>
+            <span class="role-badge">03 · CRITERIO</span>
+            <h3>Bots</h3>
+            <div class="equals">= Staff fijo con criterio</div>
+            <p class="desc">Roles persistentes con identidad, memoria y reglas propias que cruzan todos los proyectos.</p>
+          </div>
+          <div class="scope">Alcance: Permanente</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s07-p1", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s07-p2", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.fromTo("#s07-p3", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-07"] = tl;
+  </script>
+</template>

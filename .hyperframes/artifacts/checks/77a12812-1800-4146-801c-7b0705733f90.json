@@ -1,0 +1,1047 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "missing_timeline_registry",
+        "severity": "error",
+        "message": "Missing `window.__timelines` registration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\learning\\Hyperframe\\orca\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Register each composition timeline on `window.__timelines[compositionId]`."
+      }
+    ],
+    "filesScanned": 15
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 14,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-01 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-02 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-03 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-04 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-05 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-06 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-07 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-08 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-09 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-10 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-11 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-12 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-13 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      },
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "[HyperFrames] composition script error: slide-14 TypeError: Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-file": "compositions/slide-01.html",
+          "data-composition-id": "slide-01",
+          "data-start": "0",
+          "data-duration": "10",
+          "data-label": "01 · Portada",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-track-index": "0",
+          "data-track-kind": "graphics"
+        },
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:59433/",
+        "line": 2414
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "sweep_static",
+        "severity": "warning",
+        "time": 0,
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "message": "Nothing on screen moved under seek.",
+        "fixHint": "If the composition is meant to be still, add `data-no-timeline` to the element with `data-composition-id`. Otherwise confirm it seeks a paused GSAP/CSS timeline under `data-*` timing attributes rather than only autoplaying.",
+        "firstSeen": 0,
+        "lastSeen": 0,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1463.19,
+          "top": 508.14,
+          "right": 1543.31,
+          "bottom": 540.71,
+          "width": 80.12,
+          "height": 32.57
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(1)",
+        "text": "ORCA",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 427.62,
+          "right": 1503.25,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1463.19,
+          "y": 508.14,
+          "width": 80.12,
+          "height": 32.57
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1420.19,
+          "top": 547.05,
+          "right": 1586.31,
+          "bottom": 567.86,
+          "width": 166.12,
+          "height": 20.81
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(3)",
+        "text": "Centro de control",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 538,
+          "right": 1503.25,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1420.19,
+          "y": 547.05,
+          "width": 166.12,
+          "height": 20.81
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1341.47,
+          "top": 429.43,
+          "right": 1393.6,
+          "bottom": 448.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(1)",
+        "text": "Gemini",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 427.62,
+          "right": 1503.25,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1341.47,
+          "y": 429.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(6)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1604.22,
+          "top": 429.43,
+          "right": 1673.71,
+          "bottom": 448.43,
+          "width": 69.49,
+          "height": 19
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(2)",
+        "text": "DeepSeek",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1503.25,
+          "top": 427.62,
+          "right": 1638.96,
+          "bottom": 538,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1604.22,
+          "y": 429.43,
+          "width": 69.49,
+          "height": 19
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(7)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1319.31,
+          "top": 627.57,
+          "right": 1415.76,
+          "bottom": 651.1,
+          "width": 96.45,
+          "height": 23.53
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(3)",
+        "text": "Contratos",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1367.54,
+          "top": 538,
+          "right": 1503.25,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1319.31,
+          "y": 627.57,
+          "width": 96.45,
+          "height": 23.53
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "warning",
+        "time": 0.556,
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(9)",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 1617.13,
+          "top": 627.57,
+          "right": 1660.8,
+          "bottom": 651.1,
+          "width": 43.67,
+          "height": 23.53
+        },
+        "containerSelector": "div.diagram-card > svg:nth-of-type(1) > line:nth-of-type(4)",
+        "text": "Bots",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 1503.25,
+          "top": 538,
+          "right": 1638.96,
+          "bottom": 648.38,
+          "width": 135.71,
+          "height": 110.38
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1617.13,
+          "y": 627.57,
+          "width": 43.67,
+          "height": 23.53
+        },
+        "firstSeen": 0.556,
+        "lastSeen": 9.967,
+        "occurrences": 10,
+        "heldMs": 522.9999999999997,
+        "times": [
+          0.556,
+          1.667,
+          2.778,
+          3.889,
+          5,
+          6.111,
+          7.222,
+          8.333,
+          9.444,
+          9.967
+        ]
+      }
+    ],
+    "duration": 10,
+    "samples": [
+      0.556,
+      1.667,
+      2.778,
+      3.889,
+      5,
+      6.111,
+      7.222,
+      8.333,
+      9.444,
+      9.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 7,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.556,
+      2.778,
+      5,
+      7.222,
+      9.444
+    ],
+    "checked": 115,
+    "passed": 115
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 19 text elements stay under it for 0.5 s or more, the smallest \"Gemini\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Gemini",
+        "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/slide-01.html",
+        "bbox": {
+          "x": 1341.47,
+          "y": 429.43,
+          "width": 52.13,
+          "height": 19
+        },
+        "time": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fontPx": 14.48,
+        "floorPx": 28,
+        "seconds": 10,
+        "elements": [
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(4)",
+            "text": "Gemini",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(6)",
+            "text": "DeepSeek",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(8)",
+            "text": "plan / timeline",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(10)",
+            "text": "SOUL.md",
+            "fontPx": 14.48,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "Centro de control",
+            "fontPx": 16.29,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(3)",
+            "text": "Antigravity",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(5)",
+            "text": "OpenCode",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(7)",
+            "text": "Contratos",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(9)",
+            "text": "Bots",
+            "fontPx": 19.9,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "span.stack-label",
+            "text": "Stack de la demo:",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.badge > span:nth-of-type(2)",
+            "text": "CHARLA TÉCNICA + DEMO EN VIVO INTERACTIVA",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.duration-pill",
+            "text": "60 MINUTOS · 01 / 14",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(2)",
+            "text": "React",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(3)",
+            "text": "Remotion",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(4)",
+            "text": "FFmpeg / ffprobe",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(5)",
+            "text": "Whisper Flow",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(6)",
+            "text": "Python",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.stack-row > span:nth-of-type(7)",
+            "text": "Skills",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "div.diagram-card > svg:nth-of-type(1) > text:nth-of-type(1)",
+            "text": "ORCA",
+            "fontPx": 27.14,
+            "time": 0,
+            "seconds": 10
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 80
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

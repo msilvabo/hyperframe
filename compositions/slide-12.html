@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 25% 25%, rgba(0, 163, 255, 0.14), transparent 50%),
+        #060a14;
+      color: #f8fafc;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .safe {
+      width: 100%;
+      height: 100%;
+      padding: 76px 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      padding-bottom: 20px;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #38bdf8;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .slide-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #94a3b8;
+    }
+    .title {
+      font-size: 58px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-top: 10px;
+    }
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      margin-top: 16px;
+    }
+    .col {
+      background: rgba(12, 19, 36, 0.92);
+      border-radius: 24px;
+      padding: 34px 36px;
+      opacity: 0;
+    }
+    .col.pros {
+      border: 2px solid #00a3ff;
+    }
+    .col.cons {
+      border: 1px solid rgba(251, 113, 133, 0.45);
+    }
+    .col-title {
+      font-size: 36px;
+      font-weight: 900;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .pros .col-title {
+      color: #38bdf8;
+    }
+    .cons .col-title {
+      color: #fb7185;
+    }
+    ul {
+      padding-left: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 25px;
+      line-height: 1.34;
+      color: #cbd5e1;
+    }
+    strong {
+      color: #ffffff;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #38bdf8;
+    }
+  </style>
+
+  <div id="root" data-composition-id="slide-12" data-width="1920" data-height="1080">
+    <div class="safe">
+      <div>
+        <div class="header">
+          <span class="eyebrow">06 · LECCIONES APRENDIDAS</span>
+          <span class="slide-num">11 / 13</span>
+        </div>
+        <h2 class="title">Balance real: Pros y Contras de Orca</h2>
+      </div>
+
+      <div class="cols">
+        <div id="s12-pros" class="col pros">
+          <div class="col-title">PROS DE ORCA</div>
+          <ul>
+            <li><strong>Independencia de contexto:</strong> ventana limpia y enfocada por worker.</li>
+            <li><strong>Tareas paralelas:</strong> reducción real de tiempos en flujos multicapa.</li>
+            <li><strong><span class="mono">git worktree</span>:</strong> aislamiento de ramas/carpetas sin colisiones.</li>
+            <li><strong>Contenedores:</strong> entornos reproducibles para herramientas CLI (FFmpeg, Python, tests).</li>
+            <li><strong>Mix de modelos:</strong> potentes para dirección/UI y rápidos/gratuitos para CLI y QA.</li>
+            <li><strong>Sin "ceguera de autor":</strong> quien construye no es quien valida.</li>
+            <li><strong>Memoria reutilizable:</strong> roles persistentes con <span class="mono">SOUL.md</span>.</li>
+          </ul>
+        </div>
+
+        <div id="s12-cons" class="col cons">
+          <div class="col-title">CONTRAS DE ORCA</div>
+          <ul>
+            <li><strong>Complejidad inicial:</strong> diseñar roles, contratos (<span class="mono">AGENTS.md</span>, <span class="mono">plan.md</span>, <span class="mono">timeline.json</span>) y <span class="mono">SOUL.md</span>.</li>
+            <li><strong>Innecesario en tareas simples:</strong> en cambios pequeños el flujo directo es más rápido.</li>
+            <li><strong>Mayor consumo de tokens:</strong> lectura repetida de contratos/handoffs y <em>tool schemas</em> MCP.</li>
+            <li><strong>Tiempo de arranque (overhead):</strong> solo se amortiza en tareas medianas o grandes.</li>
+            <li><strong>Riesgo de sobrescritura:</strong> si los contratos no son claros o los permisos son muy abiertos.</li>
+            <li><strong>Depuración distribuida:</strong> revisar varios logs/estados (<span class="mono">STATUS.md</span>) en vez de un historial lineal.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s12-pros", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+    tl.fromTo("#s12-cons", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 3.4);
+    tl.to({}, { duration: 10 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide-12"] = tl;
+  </script>
+</template>
