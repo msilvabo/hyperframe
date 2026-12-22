@@ -188,7 +188,14 @@
 
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.to({}, { duration: 10 });
+    // Salida limpia al final del bloque para reproducción continua (sin afectar el frame de reposo en present)
+    tl.fromTo(
+      ".safe",
+      { opacity: 1, filter: "blur(0px)", scale: 1 },
+      { opacity: 0, filter: "blur(8px)", scale: 0.985, duration: 0.45, ease: "power3.in" },
+      9.45
+    );
+    tl.to({}, { duration: 10 }, 0);
     window.__timelines = window.__timelines || {};
     window.__timelines["slide-01"] = tl;
   </script>
