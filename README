@@ -1,2 +1,5 @@
 presentacion con animaciones
-npx --yes serve -l 3005 .
+    npx --yes serve -l 3005 .
+Luego abre http://localhost:3005/present.html.
+
+npx hyperframes present --port 3005

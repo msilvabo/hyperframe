@@ -269,8 +269,8 @@
   },
   "checks": {
     "latest": {
-      "revision": null,
-      "id": "7cf5d798-c2bb-4e6a-8998-43e561fa02fb"
+      "revision": "8131315e-9c08-4c29-92a0-5b4676b3e44b",
+      "id": "68b7a6c0-ad75-4998-903a-312a6c16c68c"
     },
     "revisions": {
       "ee661bf2-a4ef-4567-8351-df65d14c7fad": [
@@ -343,6 +343,43 @@
           "contentHash": "0d848f776633be3a80f1969f7c0be9f208b30c383119a3f8300cac4cd941ff8f",
           "revision": "f28a7556-c415-452f-90ed-5eb66c3f6fad",
           "inputFingerprint": "fe6c7abaaa2bd6d9b1f3b81c63ae88560d6cd4b4c070b403c203abfd4a369643",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "8131315e-9c08-4c29-92a0-5b4676b3e44b": [
+        {
+          "id": "68b7a6c0-ad75-4998-903a-312a6c16c68c",
+          "scope": "project",
+          "report": "C:\\learning\\Hyperframe\\orca\\.hyperframes\\artifacts\\checks\\68b7a6c0-ad75-4998-903a-312a6c16c68c.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797953480111,
+          "contentHash": "69aa08bb0c2a0e12f3d60e2b307ef2aeb45ea7273037dd656349fb420cc26539",
+          "revision": "8131315e-9c08-4c29-92a0-5b4676b3e44b",
+          "inputFingerprint": "482618c2c8eab14c0438f796b391636da28e37cfe7946a1eeac4f86220af28df",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
